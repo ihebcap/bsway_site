@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 200" role="img" aria-label="BSWAY">
+  <defs>
+    <clipPath id="bsway-a-right">
+      <polygon points="493,20 558,20 558,158 505,158" />
+    </clipPath>
+  </defs>
+
+  <text x="0" y="158" font-family="'Arial Black', Arial, Helvetica, sans-serif"
+        font-weight="900" font-size="175" letter-spacing="-6" fill="#1c2b39">BSWAY</text>
+
+  <text x="0" y="158" font-family="'Arial Black', Arial, Helvetica, sans-serif"
+        font-weight="900" font-size="175" letter-spacing="-6" fill="#e5393f"
+        clip-path="url(#bsway-a-right)">BSWAY</text>
+
+  <path fill="#e5393f" d="
+    M 613,8
+    C 560,6 520,10 508,30
+    C 540,22 575,18 616,26
+    Z" />
+</svg>
