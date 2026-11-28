@@ -3,23 +3,48 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BSWAY — Ingénierie informatique & ERP (Gescom, Compta, Paie & RH, Production)</title>
-<meta name="description" content="BSWAY, société d'ingénierie informatique : consulting, développement spécifique et mise en place d'ERP (Gescom, Comptabilité, Paie & RH, Production). 15 ans d'expérience.">
+<title>ERP & Logiciels de Gestion sur Mesure au Maroc – BSWAY</title>
+<meta name="description" content="BSWAY, société d'ingénierie informatique au Maroc : ERP sur mesure, consulting et développement spécifique. 15 ans d'expérience, diagnostic gratuit 30 min.">
 <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "BSWAY",
+  "url": "https://www.bsway.ma",
+  "description": "Société d'ingénierie informatique : consulting, développement spécifique et mise en place d'ERP.",
+  "address": { "@type": "PostalAddress", "addressCountry": "MA" },
+  "areaServed": { "@type": "Country", "name": "Maroc" },
+  "knowsAbout": ["ERP", "Gestion commerciale", "Comptabilité", "Paie et RH", "CRM", "Business Intelligence", "Gestion de production", "Gestion de projet"],
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Consulting ERP" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Développement spécifique" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mise en place ERP" } }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Baloo+2:wght@700;800&display=swap">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="container header-inner">
-    <a href="#top" class="logo">
-      <img src="assets/logo.svg" alt="BSWAY">
+    <a href="#top" class="logo" aria-label="BSWAY — accueil">
+      <svg class="logo-svg" viewBox="0 0 580 200" role="img" aria-label="BSWAY" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <clipPath id="bsway-a-clip-header"><rect x="330" y="-60" width="130" height="300" /></clipPath>
+        </defs>
+        <text x="0" y="158" font-family="'Baloo 2', Arial, sans-serif" font-weight="800" font-size="175" letter-spacing="-4" fill="#1c2b39">BSWAY</text>
+        <text x="0" y="158" font-family="'Baloo 2', Arial, sans-serif" font-weight="800" font-size="175" letter-spacing="-4" fill="#e5393f" clip-path="url(#bsway-a-clip-header)">BSWAY</text>
+        <path fill="#e5393f" d="M 470,8 C 430,6 400,35 385,70 C 410,55 440,35 475,22 Z" />
+      </svg>
     </a>
     <nav class="main-nav" id="main-nav">
       <a href="#services">Services</a>
-      <a href="#expertise">Expertise</a>
+      <a href="#expertise">Modules ERP</a>
+      <a href="#diagnostic">Diagnostic</a>
       <a href="#chiffres">Chiffres clés</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -34,10 +59,10 @@
 
   <section class="hero">
     <div class="container hero-inner">
-      <p class="eyebrow">Ingénierie informatique & ERP</p>
-      <h1>Votre système d'information, <span>sur mesure.</span></h1>
+      <p class="eyebrow">Ingénierie informatique & ERP au Maroc</p>
+      <h1>Votre ERP sur mesure, <span>conçu pour votre métier.</span></h1>
       <p class="hero-sub">
-        BSWAY accompagne les entreprises dans le consulting, le développement spécifique
+        BSWAY accompagne les entreprises au Maroc dans le consulting, le développement spécifique
         et la mise en place d'ERP — Gestion commerciale, Comptabilité, Paie & RH, Production.
         15 ans d'expérience au service de votre performance.
       </p>
@@ -51,7 +76,7 @@
   <section class="section" id="services">
     <div class="container">
       <p class="eyebrow center">Nos services</p>
-      <h2 class="section-title">Une expertise complète, de bout en bout</h2>
+      <h2 class="section-title">Consulting, développement spécifique et intégration ERP, de bout en bout</h2>
 
       <div class="grid grid-4">
         <div class="card">
@@ -81,25 +106,108 @@
   <section class="section section-alt" id="expertise">
     <div class="container">
       <p class="eyebrow center">Nos modules ERP</p>
-      <h2 class="section-title">Quatre piliers de votre gestion</h2>
+      <h2 class="section-title">Nos modules ERP et solutions métier</h2>
 
-      <div class="grid grid-4">
-        <div class="pillar">
-          <h3>Gescom</h3>
-          <p>Gestion commerciale : achats, ventes, stocks et facturation centralisés.</p>
+      <div class="modules-grid">
+        <div class="module-category">
+          <h3>Finance & Comptabilité</h3>
+          <ul class="module-list">
+            <li><strong>Comptabilité générale et analytique</strong>Conforme et fiable, intégrée à votre gestion au quotidien.</li>
+            <li><strong>États financiers et liasse fiscale</strong>Production automatisée, conforme aux obligations marocaines.</li>
+            <li><strong>Trésorerie et communication bancaire</strong>Suivi des flux et échanges sécurisés avec vos banques.</li>
+            <li><strong>Gestion des immobilisations</strong>Suivi, amortissements et valorisation de votre patrimoine.</li>
+            <li><strong>Gestion des règlements et recouvrement</strong>Relances et encaissements maîtrisés, moins d'impayés.</li>
+          </ul>
         </div>
-        <div class="pillar">
-          <h3>Comptabilité</h3>
-          <p>Comptabilité générale et analytique, conforme et fiable, intégrée à votre gestion.</p>
+        <div class="module-category">
+          <h3>Commerce & Relation client</h3>
+          <ul class="module-list">
+            <li><strong>Gestion commerciale et facturation</strong>Achats, ventes, stocks et facturation centralisés dans un flux unique.</li>
+            <li><strong>CRM</strong>Opportunités, suivi commercial et fidélisation de vos clients.</li>
+            <li><strong>Gestion des dossiers d'importation</strong>Suivi douanier, logistique et coûts de vos opérations d'import.</li>
+          </ul>
         </div>
-        <div class="pillar">
-          <h3>Paie & RH</h3>
-          <p>Gestion de la paie, des dossiers du personnel et des processus RH.</p>
+        <div class="module-category">
+          <h3>RH & Pilotage</h3>
+          <ul class="module-list">
+            <li><strong>Paie & Ressources humaines (SIRH)</strong>Paie, dossiers du personnel et processus RH automatisés.</li>
+            <li><strong>Business Intelligence</strong>Tableaux de bord et indicateurs pour piloter la performance.</li>
+          </ul>
         </div>
-        <div class="pillar">
-          <h3>Production</h3>
-          <p>Pilotage de la production, ordonnancement et suivi des coûts industriels.</p>
+        <div class="module-category">
+          <h3>Projet & Production</h3>
+          <ul class="module-list">
+            <li><strong>Gestion de projet</strong>Planification, ressources et suivi des livrables en temps réel.</li>
+            <li><strong>Gestion de production</strong>Ordonnancement, suivi des coûts et des flux industriels.</li>
+          </ul>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section diagnostic" id="diagnostic">
+    <div class="container">
+      <p class="eyebrow center">Diagnostic gratuit</p>
+      <h2 class="section-title">30 minutes pour cadrer votre projet ERP, avant toute proposition</h2>
+      <p class="diagnostic-intro">
+        Avant de parler solution, nous prenons le temps de comprendre votre métier. Un échange de
+        30 minutes avec un expert BSWAY — pas un commercial — pour identifier ce qui mérite réellement
+        un développement sur mesure, et ce qui ne le mérite pas. Nous ne sommes pas un simple intégrateur :
+        notre objectif est d'optimiser votre process, pas de vous vendre un produit standard.
+      </p>
+
+      <div class="diagnostic-badges">
+        <span>⏱️ 30 minutes, en visio ou sur site</span>
+        <span>🎯 Avec un expert technique et métier, pas un commercial</span>
+        <span>✅ Gratuit et sans engagement</span>
+        <span>🗣️ Une recommandation franche, même si un module standard suffit</span>
+      </div>
+
+      <div class="grid grid-3 diagnostic-steps">
+        <div class="card">
+          <div class="card-icon">01</div>
+          <h3>Votre activité et vos process</h3>
+          <p>Vous nous présentez votre entreprise, vos équipes et la façon dont l'information circule aujourd'hui entre vos services : outils, fichiers partagés, échanges manuels.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">02</div>
+          <h3>Ce qui freine votre performance</h3>
+          <p>Nous identifions ensemble les points de friction : ressaisies entre outils, tableurs isolés, logiciels qui ne communiquent pas, reporting fait à la main.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">03</div>
+          <h3>Notre recommandation</h3>
+          <p>Nous vous indiquons si un développement spécifique est justifié ou si un module existant répond déjà à votre besoin, avec un premier cadrage de budget et de délai.</p>
+        </div>
+      </div>
+
+      <div class="diagnostic-after">
+        <p><strong>Et après l'appel ?</strong> Une proposition écrite et chiffrée, avec un plan de mise en œuvre réaliste, si le projet a du sens. Sinon, nous vous orientons vers la solution la plus adaptée — même si ce n'est pas nous. Aucune relance commerciale insistante.</p>
+      </div>
+
+      <div class="diagnostic-fit">
+        <div>
+          <h4>Utile pour vous si :</h4>
+          <ul>
+            <li>Votre activité repose encore sur des tableurs partagés ou des outils qui ne se parlent pas.</li>
+            <li>Vos équipes ressaisissent les mêmes informations dans plusieurs logiciels.</li>
+            <li>Un ERP du marché ne couvre qu'une partie de votre métier.</li>
+            <li>Vous voulez un avis d'expert avant de lancer un projet ERP.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Moins utile si :</h4>
+          <ul>
+            <li>Vous cherchez uniquement un devis à comparer entre prestataires.</li>
+            <li>Un logiciel standard du marché couvre déjà l'ensemble de votre besoin.</li>
+            <li>Vous voulez faire exécuter un cahier des charges figé sans échange préalable.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="diagnostic-cta">
+        <a href="#contact" class="btn btn-primary">Réserver mon diagnostic gratuit</a>
+        <p>Choisissez un créneau de 30 minutes avec un expert BSWAY</p>
       </div>
     </div>
   </section>
@@ -107,7 +215,7 @@
   <section class="section chiffres" id="chiffres">
     <div class="container">
       <p class="eyebrow center light">En quelques chiffres</p>
-      <h2 class="section-title light">15 ans aux côtés de nos clients</h2>
+      <h2 class="section-title light">15 ans d'expertise ERP au service des entreprises marocaines</h2>
 
       <div class="grid grid-4 stats">
         <div class="stat">
@@ -123,8 +231,8 @@
           <span class="stat-label">clients accompagnés</span>
         </div>
         <div class="stat">
-          <span class="stat-number">4</span>
-          <span class="stat-label">modules ERP intégrés</span>
+          <span class="stat-number">12</span>
+          <span class="stat-label">modules ERP disponibles</span>
         </div>
       </div>
       <p class="stats-note">* Chiffres indicatifs, à confirmer.</p>
@@ -135,7 +243,7 @@
     <div class="container contact-inner">
       <div class="contact-text">
         <p class="eyebrow">Parlons de votre projet</p>
-        <h2 class="section-title left">Un projet ERP ou développement en tête ?</h2>
+        <h2 class="section-title left">Démarrer votre projet ERP au Maroc</h2>
         <p>Contactez-nous pour un échange sans engagement. Nous reviendrons vers vous rapidement.</p>
         <ul class="contact-list">
           <li>📍 Maroc</li>
@@ -170,7 +278,14 @@
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <img src="assets/logo-white.svg" alt="BSWAY" class="footer-logo">
+    <svg class="logo-svg footer-logo" viewBox="0 0 580 200" role="img" aria-label="BSWAY" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <clipPath id="bsway-a-clip-footer"><rect x="330" y="-60" width="130" height="300" /></clipPath>
+      </defs>
+      <text x="0" y="158" font-family="'Baloo 2', Arial, sans-serif" font-weight="800" font-size="175" letter-spacing="-4" fill="#ffffff">BSWAY</text>
+      <text x="0" y="158" font-family="'Baloo 2', Arial, sans-serif" font-weight="800" font-size="175" letter-spacing="-4" fill="#e5393f" clip-path="url(#bsway-a-clip-footer)">BSWAY</text>
+      <path fill="#e5393f" d="M 470,8 C 430,6 400,35 385,70 C 410,55 440,35 475,22 Z" />
+    </svg>
     <p>&copy; <span id="year"></span> BSWAY — Ingénierie informatique & ERP. Tous droits réservés.</p>
   </div>
 </footer>

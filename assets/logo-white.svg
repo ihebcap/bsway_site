@@ -1,20 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 200" role="img" aria-label="BSWAY">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 200" role="img" aria-label="BSWAY">
   <defs>
-    <clipPath id="bsway-a-right-white">
-      <polygon points="493,20 558,20 558,158 505,158" />
-    </clipPath>
+    <clipPath id="bsway-a-clip-w"><rect x="330" y="-60" width="130" height="300" /></clipPath>
   </defs>
-
-  <text x="0" y="158" font-family="'Arial Black', Arial, Helvetica, sans-serif"
-        font-weight="900" font-size="175" letter-spacing="-6" fill="#ffffff">BSWAY</text>
-
-  <text x="0" y="158" font-family="'Arial Black', Arial, Helvetica, sans-serif"
-        font-weight="900" font-size="175" letter-spacing="-6" fill="#e5393f"
-        clip-path="url(#bsway-a-right-white)">BSWAY</text>
-
-  <path fill="#e5393f" d="
-    M 613,8
-    C 560,6 520,10 508,30
-    C 540,22 575,18 616,26
-    Z" />
+  <text x="0" y="158" font-family="'Baloo 2', Arial, sans-serif" font-weight="800" font-size="175" letter-spacing="-4" fill="#ffffff">BSWAY</text>
+  <text x="0" y="158" font-family="'Baloo 2', Arial, sans-serif" font-weight="800" font-size="175" letter-spacing="-4" fill="#e5393f" clip-path="url(#bsway-a-clip-w)">BSWAY</text>
+  <path fill="#e5393f" d="M 470,8 C 430,6 400,35 385,70 C 410,55 440,35 475,22 Z" />
 </svg>
