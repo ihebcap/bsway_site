@@ -262,6 +262,24 @@ a { color: inherit; text-decoration: none; }
 .diagnostic-cta { text-align: center; }
 .diagnostic-cta p { margin-top: 12px; color: var(--text-muted); font-size: 0.85rem; }
 
+/* Approche */
+.approche-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.approche-text p { color: var(--text-muted); }
+.approche-points { display: flex; flex-direction: column; gap: 20px; }
+.approche-point {
+  background: var(--bg-alt);
+  border-left: 4px solid var(--red);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+}
+.approche-point h3 { color: var(--navy); margin-bottom: 6px; font-size: 1.05rem; }
+.approche-point p { color: var(--text-muted); font-size: 0.9rem; }
+
 /* Chiffres */
 .chiffres {
   background: linear-gradient(135deg, var(--navy), var(--navy-light));
@@ -347,6 +365,7 @@ a { color: inherit; text-decoration: none; }
   .grid-3 { grid-template-columns: 1fr; }
   .modules-grid { grid-template-columns: 1fr; }
   .diagnostic-fit { grid-template-columns: 1fr; }
+  .approche-inner { grid-template-columns: 1fr; }
   .contact-inner { grid-template-columns: 1fr; }
 }
 
